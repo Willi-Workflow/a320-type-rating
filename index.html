@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#172231" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="A320" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <title>A320 Type Rating</title>
+    <script type="module" crossorigin src="./assets/index-DfGljqvn.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B5JoSF4b.css">
+  </head>
+  <body>
+    <div id="app" class="app">
+      <header class="kopfleiste">
+        <span class="app-name">A320 Type Rating</span>
+        <nav id="reiter" class="reiter-halter" aria-label="Sections"></nav>
+        <p id="stand" class="stand" aria-live="off"></p>
+      </header>
+      <div id="arbeitsflaeche" class="arbeitsflaeche">
+        <main class="buehne" aria-label="Cockpit view">
+          <div id="leinwand-halter" class="leinwand-halter"></div>
+          <nav id="blickpunkte" class="blickpunkte" aria-label="Viewpoints"></nav>
+          <p id="modell-status" class="modell-status" role="status"></p>
+        </main>
+        <aside id="seitenleiste" class="seitenleiste" aria-label="Selected control"></aside>
+      </div>
+    </div>
+  </body>
+</html>
