@@ -1,0 +1,1 @@
+import{t as e}from"./dom-pcgZSTWF.js";function t(t,n,r){let i=r?e(`button`,{type:`button`,class:`knopf haupt`},r.text):null;i&&r&&i.addEventListener(`click`,r.aktion),t.append(e(`div`,{class:`startmeldung`,role:`alert`},e(`div`,{class:`startmeldung-inhalt`},e(`p`,{class:`startmeldung-text`},n),i))),i?.focus()}export{t as zeigeStartmeldung};

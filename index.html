@@ -3,33 +3,39 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="dark" />
-    <meta name="theme-color" content="#172231" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#ffffff" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="A320" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <title>A320 Type Rating</title>
-    <script type="module" crossorigin src="./assets/index-BLg2Q7E-.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DkV-w81Z.css">
+    <script type="module" crossorigin src="./assets/index-DdjW4jEf.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DWGl0Nq8.css">
   </head>
   <body>
     <div id="app" class="app">
+      <a class="sprunglink" href="#arbeitsflaeche">Skip to content</a>
       <header class="kopfleiste">
         <span class="app-name">A320 Type Rating</span>
         <nav id="reiter" class="reiter-halter" aria-label="Sections"></nav>
-        <p id="stand" class="stand" aria-live="off"></p>
       </header>
-      <div id="arbeitsflaeche" class="arbeitsflaeche">
-        <main class="buehne" aria-label="Cockpit view">
-          <div id="leinwand-halter" class="leinwand-halter"></div>
-          <nav id="blickpunkte" class="blickpunkte" aria-label="Viewpoints"></nav>
-          <p id="modell-status" class="modell-status" role="status"></p>
-        </main>
-        <aside id="seitenleiste" class="seitenleiste" aria-label="Selected control"></aside>
-      </div>
+      <main id="arbeitsflaeche" class="arbeitsflaeche" tabindex="-1">
+        <section id="buehne" class="buehne" aria-label="Cockpit">
+          <div class="cockpit-leiste">
+            <nav id="blickpunkte" class="blickpunkte" aria-label="Viewpoints"></nav>
+            <div id="cockpit-werkzeuge" class="cockpit-werkzeuge"></div>
+          </div>
+          <div class="cockpit-bild">
+            <div id="leinwand-halter" class="leinwand-halter"></div>
+            <aside id="seitenleiste" class="infokarte" aria-label="Selected control" hidden></aside>
+          </div>
+          <div id="finde" class="finde" hidden></div>
+        </section>
+        <p id="modell-status" class="modell-status" role="status"></p>
+      </main>
     </div>
   </body>
 </html>
